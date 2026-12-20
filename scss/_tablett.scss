@@ -1,0 +1,11 @@
+@media (min-width: 768px) and (max-width: 1023px) {
+    main {
+        padding: 25px;
+    }
+    .projects {
+        grid-template-columns: (1fr 1fr);
+    }
+    .contact {
+        grid-template-columns: (1fr 1fr);
+    }
+}
