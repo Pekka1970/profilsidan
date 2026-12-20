@@ -1,0 +1,85 @@
+
+* {
+    box-sizing: border-box;
+}
+body {
+    background-image: url('../images/back01.jpg');
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #000000;
+    color: #ffffff;
+}
+header {
+    background-color: #000000;
+    padding: 10px;
+    text-align: center;
+}
+header img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ff0000;
+    border-radius: 5px;
+}
+main {
+    padding: 15px;
+    margin: auto;
+}
+section {
+    margin-bottom: 20px;
+}
+h2 {
+    color: #ffffff;
+}
+.projects {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+article {
+    background-color: #645555;
+    border: 1px solid #ff0000;
+    border-radius: 5px;
+    padding: 15px;
+}
+.contact {
+    display:grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+address {
+    font-style: normal;
+    line-height: 1.8;
+}
+form {
+    display:grid;
+    gap: 10px;
+}
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    font: inherit;
+    border: 1px solid #cccccc;    
+}
+fieldset {
+    border: 1px solid #cccccc;
+}
+button {
+    background-color: #ff0000;
+    color: #ffffff;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+footer {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 10px;
+    text-align: center;
+}

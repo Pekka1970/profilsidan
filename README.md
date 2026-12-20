@@ -1,2 +1,29 @@
-# profilsidan
-Inlämningsuppgift 1
+# fed26d-html-css-inl-1-pekka1970
+# Peter "Pekka" Nilsson
+# Profilsida om min musikaliska karriär.
+
+## Tekiniker jag använt:
+    HTML
+    CSS
+    Sass(SCSS)
+    CSS Grid
+    Media Queries
+
+## Responsiv design
+Webplatsen är byggd enligt Mobile First-principen
+    Mobil: upp till 67 px
+    Tablet: 768-1023 px
+    Desktop: 1024-1439 px
+    Large Desktop: 1440 px och uppåt
+
+## Sass
+    SCSS-koden är upp delad i 4 partials:
+        _mobile.css
+        _tablet.scss
+        _desktop.scss
+        _desktop_large.scss
+    De läses in genom style.scss och kompileras till style.css.
+
+## Skärmdumpar på den responsiva delen
+    
+
