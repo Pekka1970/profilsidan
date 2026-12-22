@@ -25,5 +25,11 @@ Webplatsen är byggd enligt Mobile First-principen
     De läses in genom style.scss och kompileras till style.css.
 
 ## Skärmdumpar på den responsiva delen
-    
+![Mobil version](<mobile.png>)
+![768-1023px](<tablet.png>)
+![1024-1439px](<desktop.png>)
+![1440px-](<large_desktop.png>)
 
+## Lighthouserapporter Chrome
+![Mobile](<lighthouse_mobile.png>)
+![Desktop](<lighthouse_desktop.png>)
