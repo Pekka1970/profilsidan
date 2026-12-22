@@ -11,7 +11,7 @@
 
 ### Responsiv design
 Webplatsen är byggd enligt Mobile First-principen
-    Mobil: upp till 67 px
+    Mobil: upp till 767 px
     Tablet: 768-1023 px
     Desktop: 1024-1439 px
     Large Desktop: 1440 px och uppåt
@@ -39,3 +39,6 @@ Webplatsen är byggd enligt Mobile First-principen
 
 ### HTML validering
 Jag körde min HTML-kod på validatehtml.com och fick en Best Practice varning. Det uppkom tack vare att knappen inte är submit knapp. så enligt uppgiften så är det rätt ändå.
+
+### CSS validering
+CSS-koden validerades på https://jigsaw.w3.org/css-validator/ och var utan anmärkningar.
