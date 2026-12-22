@@ -36,3 +36,6 @@ Webplatsen är byggd enligt Mobile First-principen
 
 ## Lighthouserapport Firefox
 <img width="526" height="430" alt="image" src="https://github.com/user-attachments/assets/62dcbcac-42f3-425e-aaf6-6e6d518b2490" />
+
+## HTML validering
+Jag körde min HTML-kod på validatehtml.com och fick en Best Practice varning. Det uppkom tack vare att knappen inte är submit knapp. så enligt uppgiften så är det rätt ändå.
