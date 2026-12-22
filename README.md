@@ -2,7 +2,7 @@
 # Peter "Pekka" Nilsson
 # Profilsida om min musikaliska karriär.
 
-## Tekiniker jag använt:
+## Tekniker jag använt:
     HTML
     CSS
     Sass(SCSS)
